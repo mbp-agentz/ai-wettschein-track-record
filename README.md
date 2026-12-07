@@ -7,17 +7,17 @@ Most tipster sites show you the wins. This repository exists for the opposite re
 ## Current numbers
 
 <!-- summary:start -->
-_Settled predictions up to 2026-11-29. Lower log loss and Brier are better._
+_Settled predictions up to 2026-12-06. Lower log loss and Brier are better._
 
 | Competition | Matches | Favourite correct | Log loss (1X2) | Brier (1X2) | vs. guessing (1.099) |
 |---|---:|---:|---:|---:|---|
-| **All** | 576 | 57.5% | 0.940 | 0.554 | better |
-| Serie A | 98 | 63.3% | 0.888 | 0.515 | better |
-| La Liga | 97 | 55.7% | 0.927 | 0.544 | better |
-| Premier League | 90 | 50.0% | 1.044 | 0.630 | better |
-| 2. Bundesliga | 81 | 54.3% | 1.005 | 0.597 | better |
-| Bundesliga | 81 | 55.6% | 0.990 | 0.590 | better |
-| Ligue 1 | 81 | 58.0% | 0.906 | 0.533 | better |
+| **All** | 645 | 56.4% | 0.952 | 0.562 | better |
+| Premier League | 110 | 48.2% | 1.054 | 0.636 | better |
+| La Liga | 109 | 55.0% | 0.927 | 0.545 | better |
+| Serie A | 108 | 61.1% | 0.918 | 0.534 | better |
+| 2. Bundesliga | 90 | 54.4% | 1.012 | 0.602 | better |
+| Bundesliga | 90 | 55.6% | 0.979 | 0.583 | better |
+| Ligue 1 | 90 | 57.8% | 0.921 | 0.544 | better |
 | UEFA Nations League A | 48 | 70.8% | 0.742 | 0.418 | better |
 <!-- summary:end -->
 
